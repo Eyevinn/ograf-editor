@@ -2,7 +2,7 @@
 
 A web-based graphics template editor for broadcast, built on the EBU OGraf standard. Author professional broadcast graphics, lower thirds, titles, bugs, and custom overlays, without writing code.
 
-Try it on [Eyevinn Open Source Cloud](https://app.osaas.io/browse/eyevinn-ograf-editor).
+Try it on [Eyevinn Open Source Cloud](https://www.liivo.ai/service/eyevinn-ograf-editor.html).
 
 ![OGraf Template Editor Screenshot](screenshot.png)
 
